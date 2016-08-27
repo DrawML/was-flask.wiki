@@ -1,6 +1,4 @@
-#Welcome to the was-flask wiki!
-
-* DrawML WAS-flask REST API
+# DrawML WAS-flask REST API
 
 | URI(default)                       | Method     | 
 | ---------------------------------- |:----------:| 
