@@ -1,11 +1,10 @@
 # DrawML WAS-flask REST API
 
-| URI(default)                       | Method     | 
-| ---------------------------------- |:----------:| 
-| /experiment/\<user_id\>  (index)   | GET        | 
-| /experiment/create                 | POST       |                           |
-| /experiment/delete                 | POST       | 
-| /experiment/update                 | POST       | 
+| URI(default)                       | Method     | Description |
+| ---------------------------------- |:----------:| ----------- |
+| /experiment/\<user_id\>  (index)   | GET        |             |
+| /experiment/                       | POST       | Create      |
+| /experiment/                       | PUT        | Update      |
 
 -----------------------------------
 ### /experiment/\<user_id\>  (index)
@@ -15,7 +14,7 @@
 
 
 -----------------------------------
-### /experiment/create
+### /experiment/  (POST, create)
 ##### Params(default) : 
 ```javascript
 {
@@ -48,7 +47,7 @@
 
 
 -----------------------------------
-### /experiment/udpate
+### /experiment/ (PUT, update)
 ##### Params(default) : 
 ```javascript
 {
