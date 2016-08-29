@@ -1,11 +1,11 @@
 # DrawML WAS-flask REST API
 
-| URI(default)                        | Method     | Description |
-| ----------------------------------  |:----------:| ----------- |
-| /experiment/\<user_id\>  (index)    | GET        | get all user's exp            |
-| /experiment/\<user_id\>/\<exp_name\>| GET        | get specific exp            |
-| /experiment/                        | POST       | Create      |
-| /experiment/                        | PUT        | Update      |
+| URI(default)                        | Method     | Description          | Default   |
+| ----------------------------------  |:----------:| -------------------- | --------  |
+| /experiment/\<user_id\>             | GET        | get all user's exp   | index     |
+| /experiment/\<user_id\>/\<exp_name\>| GET        | get specific exp     | index, '' |
+| /experiment/                        | POST       | Create               |           |
+| /experiment/                        | PUT        | Update               |           |
 
 -----------------------------------
 ### /experiment/\<user_id\>  (index)
