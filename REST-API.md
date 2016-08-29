@@ -7,12 +7,6 @@
 | /experiment/                        | POST       | Create               |           |
 | /experiment/                        | PUT        | Update               |           |
 
------------------------------------
-### /experiment/\<user_id\>  (index)
-##### Params(default) : none
-##### Return value    : All experiments own by \<user_id\>
-##### Description     : show all user’s experiments
-
 
 -----------------------------------
 ### /experiment/  (POST, create)
