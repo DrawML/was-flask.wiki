@@ -2,7 +2,8 @@
 
 | URI(default)                       | Method     | Description |
 | ---------------------------------- |:----------:| ----------- |
-| /experiment/\<user_id\>  (index)   | GET        |             |
+| /experiment/\<user_id\>  (index)   | GET        | get all user's exp            |
+| /experiment/\<user_id\>/\<exp_name\>| GET        | get all user's exp            |
 | /experiment/                       | POST       | Create      |
 | /experiment/                       | PUT        | Update      |
 
