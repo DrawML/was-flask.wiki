@@ -1,11 +1,17 @@
 # DrawML WAS-flask REST API
 
-| URI(default)                        | Method     | Description          | Default   |
-| ----------------------------------  |:----------:| -------------------- | --------  |
-| /experiment/\<user_id\>             | GET        | get all user's exp   | index     |
-| /experiment/\<user_id\>/\<exp_name\>| GET        | get specific exp     | index, '' |
-| /experiment/                        | POST       | Create               |           |
-| /experiment/                        | PUT        | Update               |           |
+| URI(default)                        | Method     | Description                | Default   |
+| ----------------------------------  |:----------:| -------------------------- | --------  |
+| /experiment/\<user_id\>             | GET        | get all user's exp         | index     |
+| /experiment/\<user_id\>/\<exp_name\>| GET        | get specific exp           | index, '' |
+| /experiment/                        | POST       | create exp                 |           |
+| /experiment/\<user_id\>/\<exp_name\>| PATCH      | update exp                 |           |
+| /experiment/\<user_id\>/\<exp_name\>| DELETE     | delete exp                 |           |
+| /data/upload                        | GET        | show upload form           |           |
+| /data/upload                        | POST       | upload new file            |           |
+| /data/\<user_id\>                   | GET        | get all user's data files  | index     |
+| /data/\<user_id\>/\<data_name\>     | GET        | get specific data file     | index, '' |
+| /data/\<user_id\>/\<data_name\>     | DELETE     | delete data                |           |
 
 
 -----------------------------------
