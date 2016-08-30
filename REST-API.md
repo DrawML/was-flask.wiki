@@ -3,7 +3,7 @@
 | URI(default)                        | Method     | Description                | Default   |
 | ----------------------------------  |:----------:| -------------------------- | --------  |
 | /                                   | GET        | redirect to index          |           |
-| /index                              | GET        | initial page               | index     |
+| /index                              | GET        | initial page               |           |
 | /experiment/\<user_id\>             | GET        | get all user's exp         | index     |
 | /experiment/\<user_id\>/\<exp_name\>| GET        | get specific exp           | index, '' |
 | /experiment/                        | POST       | create exp                 |           |
