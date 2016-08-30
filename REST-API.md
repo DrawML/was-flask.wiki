@@ -35,7 +35,7 @@
 
 
 -----------------------------------
-### /experiment/delete
+### /experiment/userid/exp_name (DELETE)
 ##### Params(default) : 
 ```javascript
 {
@@ -50,11 +50,10 @@
 
 
 -----------------------------------
-### /experiment/ (PUT, update)
+### /experiment/userid/exp_name (PATCH, update)
 ##### Params(default) : 
 ```javascript
 {
-  "exp_name":"myexp_before",
   "exp_data":{
     "name": "myexp_after",
     "user_id": "user1",
