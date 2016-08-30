@@ -36,15 +36,7 @@
 
 -----------------------------------
 ### /experiment/userid/exp_name (DELETE)
-##### Params(default) : 
-```javascript
-{
-  "exp_data":{
-    "name": "myexp",
-    "user_id": "user1"
-  }
-}
-```
+##### Params(default) : none
 ##### Return value    : 
 ##### Description     : 
 
