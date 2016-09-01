@@ -9,6 +9,7 @@
 | /experiment/                        | POST       | create exp                 |           |
 | /experiment/\<user_id\>/\<exp_name\>| PATCH      | update exp                 |           |
 | /experiment/\<user_id\>/\<exp_name\>| DELETE     | delete exp                 |           |
+| /experiment/run                     | POST       | run exp                    |           |
 | /data/upload                        | GET        | show upload form           |           |
 | /data/upload                        | POST       | upload new file            |           |
 | /data/\<user_id\>                   | GET        | get all user's data files  | index     |
@@ -54,6 +55,37 @@
     "input": 2048
   }
 }
+```
+##### Return value    : 
+##### Description     : 
+
+
+-----------------------------------
+### /experiment/run (POST)
+##### Params(default) : 
+```xml
+<experiment>
+    <input>
+
+    </input>
+    <model>
+        <type>logistic_regression</type>
+        <initializer>
+            <type>random_uniform</type> <!-- valid type -->
+            <min>-1.0</min>     <!-- float -->
+            <max>1.0</max>    <!-- float -->
+        </initializer>
+        <optimizer>
+            <type>gradient_descent</type>           <!-- valid type -->
+            <learning_rate>0.01</learning_rate>     <!-- float -->
+        </optimizer>
+        <regularization>
+            <enable>true</enable>
+            <lambda>0.0</lambda>
+        </regularization>
+        <training_epoch>1024</training_epoch>     <!-- unsigned -->
+    </model>
+</experiment>
 ```
 ##### Return value    : 
 ##### Description     : 
