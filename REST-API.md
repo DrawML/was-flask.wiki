@@ -4,27 +4,26 @@
 | ----------------------------------  |:----------:| -------------------------- | --------  |
 | /                                   | GET        | redirect to index          |           |
 | /index                              | GET        | initial page               |           |
-| /experiment/\<user_id\>             | GET        | get all user's exp         | index     |
-| /experiment/\<user_id\>/\<exp_name\>| GET        | get specific exp           | index, '' |
-| /experiment/                        | POST       | create exp                 |           |
-| /experiment/\<user_id\>/\<exp_name\>| PATCH      | update exp                 |           |
-| /experiment/\<user_id\>/\<exp_name\>| DELETE     | delete exp                 |           |
-| /experiment/run                     | POST       | run exp                    |           |
+| /experiments/                       | GET        | get all user's exp         |           |
+| /experiments/\<exp_id\>             | GET        | get specific exp           |           |
+| /experiments/                       | POST       | create exp                 |           |
+| /experiments/\<exp_id\>             | PATCH      | update exp                 |           |
+| /experiments/\<exp_id\>             | DELETE     | delete exp                 |           |
+| /experiments/run                    | POST       | run exp                    |           |
 | /data/upload                        | GET        | show upload form           |           |
 | /data/upload                        | POST       | upload new file            |           |
-| /data/\<user_id\>                   | GET        | get all user's data files  | index     |
-| /data/\<user_id\>/\<data_name\>     | GET        | get specific data file     | index, '' |
+| /data/\<user_id\>                   | GET        | get all user's data files  |           |
+| /data/\<user_id\>/\<data_name\>     | GET        | get specific data file     |           |
 | /data/\<user_id\>/\<data_name\>     | DELETE     | delete data                |           |
 
 
 -----------------------------------
-### /experiment/  (POST, create)
+### /experiments/  (POST, create)
 ##### Params(default) : 
 ```javascript
 {
   "exp_data":{
     "name": "myexp",
-    "user_id": "user1",
     "drawing":"febric...",
     "xml": "<experiment>..</experiment>",
     "input": 2048
@@ -36,20 +35,19 @@
 
 
 -----------------------------------
-### /experiment/userid/exp_name (DELETE)
+### /experiments/exp_id (DELETE)
 ##### Params(default) : none
 ##### Return value    : 
 ##### Description     : 
 
 
 -----------------------------------
-### /experiment/userid/exp_name (PATCH, update)
+### /experiments/exp_id (PATCH, update)
 ##### Params(default) : 
 ```javascript
 {
   "exp_data":{
     "name": "myexp_after",
-    "user_id": "user1",
     "drawing":"febric..",
     "xml": "<experiment>..</experiment>",
     "input": 2048
@@ -61,7 +59,7 @@
 
 
 -----------------------------------
-### /experiment/run (POST)
+### /experiments/run (POST)
 ##### Params(default) : 
 ```xml
 <experiment>
