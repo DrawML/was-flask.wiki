@@ -4,6 +4,9 @@
 | ----------------------------------  |:----------:| -------------------------- | --------  |
 | /                                   | GET        | redirect to index          |           |
 | /index                              | GET        | initial page               |           |
+| /auth/signin                        | GET        | signin page                |           |
+| /auth/signout                       | GET        | signout                    |           |
+| /auth/register                      | GET        | register                   |           |
 | /experiments/                       | GET        | get all user's exp         |           |
 | /experiments/\<exp_id\>             | GET        | get specific exp           |           |
 | /experiments/                       | POST       | create exp                 |           |
