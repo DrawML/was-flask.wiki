@@ -14,10 +14,11 @@
 | /experiments/\<exp_id\>             | DELETE     | delete exp                 |           |
 | /experiments/run                    | POST       | run exp                    |           |
 | /data/upload                        | GET        | show upload form           |           |
-| /data/upload                        | POST       | upload new file            |           |
-| /data/\<user_id\>                   | GET        | get all user's data files  |           |
-| /data/\<user_id\>/\<data_name\>     | GET        | get specific data file     |           |
-| /data/\<user_id\>/\<data_name\>     | DELETE     | delete data                |           |
+| /data/                              | POST       | upload new file            |           |
+| /data/                              | GET        | get all user's data files  |           |
+| /data/\<data_id\>                   | GET        | get specific data file     |           |
+| /data/\<data_id\>                   | PATCH      | update data(name)          |           |
+| /data/\<data_id\>                   | DELETE     | delete data                |           |
 
 
 -----------------------------------
@@ -91,6 +92,15 @@
 ##### Return value    : 
 ##### Description     : 
 
+-----------------------------------
+| /data/\<data_id\>                   | PATCH      | update data(name)          |           |
+```javascript
+{
+  "data":{
+    "name": "file_name",
+  }
+}
+```
 
 
 Reference
