@@ -15,6 +15,7 @@
 | /experiments/\<exp_id\>run          | POST       | run exp                    |           |
 | /experiments/\<exp_id\>stop         | DELETE     | stop exp                   |           |
 | /experiments/\<exp_id\>status       | GET        | get experiement status     |           |
+| /experiments/\<exp_id\>clear        | DELETE     | clear experiement status cache     |           |
 | /data/upload                        | GET        | show upload form           |           |
 | /data/                              | POST       | upload new file            |           |
 | /data/                              | GET        | get all user's data files  |           |
