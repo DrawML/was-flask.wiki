@@ -13,7 +13,7 @@
 | /experiments/\<exp_id\>             | PATCH      | update exp                 |           |
 | /experiments/\<exp_id\>             | DELETE     | delete exp                 |           |
 | /experiments/\<exp_id\>run          | POST       | run exp                    |           |
-| /experiments/\<exp_id\>stop         | POST       | stop exp                   |           |
+| /experiments/\<exp_id\>stop         | DELETE     | stop exp                   |           |
 | /experiments/\<exp_id\>status       | GET        | get experiement status     |           |
 | /data/upload                        | GET        | show upload form           |           |
 | /data/                              | POST       | upload new file            |           |
