@@ -12,7 +12,8 @@
 | /experiments/                       | POST       | create exp                 |           |
 | /experiments/\<exp_id\>             | PATCH      | update exp                 |           |
 | /experiments/\<exp_id\>             | DELETE     | delete exp                 |           |
-| /experiments/run                    | POST       | run exp                    |           |
+| /experiments/\<exp_id\>run          | POST       | run exp                    |           |
+| /experiments/\<exp_id\>stop         | POST       | stop exp                   |           |
 | /data/upload                        | GET        | show upload form           |           |
 | /data/                              | POST       | upload new file            |           |
 | /data/                              | GET        | get all user's data files  |           |
