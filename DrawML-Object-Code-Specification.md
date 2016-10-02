@@ -1,19 +1,30 @@
-# DrawML Object Code Specification
+DrawML Object Code Specification
+====================================
 
-| Name                                | type       | system arguments           | return    |
+Object Code
+--------------------------
+| Name                                | code type  | task type                  | return    |
 | ----------------------------------  |:----------:| -------------------------- | --------  |
-| data preprocessing                  | default    | num_of_inputfile(N), input_file_path1, ... , input_file_pathN, output_file_path          |      |
-| convolution neural network          | train      | input_file_path, output_session_path |           |
-| linear regression                   | train      | input_file_path, output_session_path |           |
-| logistic regression                 | train      | input_file_path, output_session_path |           |
-| neural network                      | train      | input_file_path, output_session_path |           |
-| polynomial regression               | train      | input_file_path, output_session_path |           |
-| recurrent neural network            | train      | input_file_path, output_session_path |           |
-| softmax regression                  | train      | input_file_path, output_session_path |           |
-| convolution neural network          | test       | input_file_path, output_session_path |           |
-| linear regression                   | test       | input_file_path, output_session_path |           |
-| logistic regression                 | test       | input_file_path, output_session_path |           |
-| neural network                      | test       | input_file_path, output_session_path |           |
-| polynomial regression               | test       | input_file_path, output_session_path |           |
-| recurrent neural network            | test       | input_file_path, output_session_path |           |
-| softmax regression                  | test       | input_file_path, output_session_path |           |
+| data preprocessing                  | default    | data processing task       |           |
+| convolution neural network          | train      | tensorflow task            |           |
+| linear regression                   | train      | tensorflow task            |           |
+| logistic regression                 | train      | tensorflow task            |           |
+| neural network                      | train      | tensorflow task            |           |
+| polynomial regression               | train      | tensorflow task            |           |
+| recurrent neural network            | train      | tensorflow task            |           |
+| softmax regression                  | train      | tensorflow task            |           |
+| convolution neural network          | test       | tensorflow task            |           |
+| linear regression                   | test       | tensorflow task            |           |
+| logistic regression                 | test       | tensorflow task            |           |
+| neural network                      | test       | tensorflow task            |           |
+| polynomial regression               | test       | tensorflow task            |           |
+| recurrent neural network            | test       | tensorflow task            |           |
+| softmax regression                  | test       | tensorflow task            |           |
+
+
+Task Type
+------------------
+| Name                                | system arguments           | return    |
+| ----------------------------------  | -------------------------- | --------  |
+| data proprocessing task             | num_of_inputfile(N), input_file_path1, ... , input_file_pathN, output_file_path          |      |
+| tensorflow task                     | input_file_path, output_session_path |           |
