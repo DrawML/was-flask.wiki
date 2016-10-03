@@ -27,4 +27,4 @@ Task Type
 | Name                                | system arguments           | return    |
 | ----------------------------------  | -------------------------- | --------  |
 | data proprocessing task             | num_of_inputfile(N), input_file_path1, ... , input_file_pathN, output_file_path          |      |
-| tensorflow task                     | input_file_path, output_session_path |           |
+| tensorflow task                     | input_file_path, session_path, output_file_path |           |
