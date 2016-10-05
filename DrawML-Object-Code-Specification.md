@@ -3,28 +3,39 @@ DrawML Object Code Specification
 
 Object Code
 --------------------------
-| Name                                | code type  | task type                  | return    |
-| ----------------------------------  |:----------:| -------------------------- | --------  |
-| data preprocessing                  | default    | data processing task       |           |
-| convolution neural network          | train      | tensorflow task            |           |
-| linear regression                   | train      | tensorflow task            |           |
-| logistic regression                 | train      | tensorflow task            |           |
-| neural network                      | train      | tensorflow task            |           |
-| polynomial regression               | train      | tensorflow task            |           |
-| recurrent neural network            | train      | tensorflow task            |           |
-| softmax regression                  | train      | tensorflow task            |           |
-| convolution neural network          | test       | tensorflow task            |           |
-| linear regression                   | test       | tensorflow task            |           |
-| logistic regression                 | test       | tensorflow task            |           |
-| neural network                      | test       | tensorflow task            |           |
-| polynomial regression               | test       | tensorflow task            |           |
-| recurrent neural network            | test       | tensorflow task            |           |
-| softmax regression                  | test       | tensorflow task            |           |
+| Name                                | Code type  | Task Type                  |
+| ----------------------------------  |:----------:| -------------------------- |
+| data preprocessing                  | default    | data processing task       |
+| convolution neural network          | train      | tensorflow train task            |
+| linear regression                   | train      | tensorflow train task            | 
+| logistic regression                 | train      | tensorflow train task            | 
+| neural network                      | train      | tensorflow train task            |
+| polynomial regression               | train      | tensorflow train task            |
+| recurrent neural network            | train      | tensorflow train task            |   
+| softmax regression                  | train      | tensorflow train task            |   
+| convolution neural network          | test       | tensorflow test task            |           
+| linear regression                   | test       | tensorflow test task            |           
+| logistic regression                 | test       | tensorflow test task            |           
+| neural network                      | test       | tensorflow test task            |           
+| polynomial regression               | test       | tensorflow test task            |           
+| recurrent neural network            | test       | tensorflow test task            |           
+| softmax regression                  | test       | tensorflow test task            |   
 
 
 Task Type
 ------------------
-| Name                                | system arguments           | return    |
-| ----------------------------------  | -------------------------- | --------  |
-| data proprocessing task             | num_of_inputfile(N), input_file_path1, ... , input_file_pathN, output_file_path          |      |
-| tensorflow task                     | input_file_path, session_path, output_file_path |           |
+| Name                                | System arguments           |
+| ----------------------------------  | -------------------------- |
+| data proprocessing task             | num_of_data_file(N), data_file_path1, ... , data_file_pathN, result_file_path          |      |
+| tensorflow train task                     | data_file_path, session_file_path for store, result_file_path |
+| tensorflow test task                     | data_file_path, session_file_path for load, result_file_path |
+
+
+File Type
+-------------------
+| Name                      | Data Type           | Description                                     |
+| ------------------------- | ------------------- | --------------------------------------------------- |
+| Code File                 | Text                | Object Code / Executable Code                   |
+| Data File                 | Text                | Data for data processing / training / testing    |
+| Result File               | Text                | Processed data / Training Result / Testing Result   |
+| Session File              | Binary              | Trained Model (.ckpt created by tensorflow)   |
