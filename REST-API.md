@@ -18,8 +18,10 @@
 | /experiments/\<exp_id\>clear        | DELETE     | clear experiement status cache     |           |
 | /data/upload                        | GET        | show upload form           |           |
 | /data/                              | POST       | upload new file            |           |
-| /data/                              | GET        | get all user's data files  |           |
-| /data/\<data_id\>                   | GET        | get specific data file     |           |
+| /data/                              | GET        | show all data files        |           |
+| /data/\<data_id\>                   | GET        | show specific data file    |           |
+| /data/api                           | GET        | get all user's data files  |           |
+| /data/api/\<data_id\>               | GET        | get specific data file     |           |
 | /data/\<data_id\>                   | PATCH      | update data(name)          |           |
 | /data/\<data_id\>                   | DELETE     | delete data                |           |
 
@@ -96,7 +98,46 @@
 ##### Description     : 
 
 -----------------------------------
-| /data/\<data_id\>                   | PATCH      | update data(name)          |           |
+### /data/api (GET)
+##### Params(default) : 
+```javascript
+{
+  [
+    { 
+      "user_id": 1, 
+      "name": "file2", 
+      "path": "file_path", 
+      "date_modified": "2016-09-18 00:48:34", 
+      "date_created": "2016-09-18 00:45:38", 
+      "id": 7
+    },
+    { 
+      "user_id": 1, 
+      "name": "file3", 
+      "path": "file_path", 
+      "date_modified": "2016-09-18 00:48:34", 
+      "date_created": "2016-09-18 00:45:38", 
+      "id": 8
+    }
+  ]
+}
+```
+-----------------------------------
+### /data/api/\<data_id\> (GET)
+##### Params(default) : 
+```javascript
+{ 
+      "user_id": 1, 
+      "name": "file3", 
+      "path": "file_path", 
+      "date_modified": "2016-09-18 00:48:34", 
+      "date_created": "2016-09-18 00:45:38", 
+      "id": 8
+}
+```
+-----------------------------------
+### /data/\<data_id\> (PATCH)
+##### Params(default) : 
 ```javascript
 {
   "data":{
@@ -104,6 +145,7 @@
   }
 }
 ```
+
 
 
 Reference
