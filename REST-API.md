@@ -7,8 +7,9 @@
 | /auth/signin                        | GET        | signin page                |           |
 | /auth/signout                       | GET        | signout                    |           |
 | /auth/register                      | GET        | register                   |           |
-| /experiments/                       | GET        | get all user's exp         |           |
-| /experiments/\<exp_id\>             | GET        | get specific exp           |           |
+| /experiments/                       | GET        | show all user's exp         |           |
+| /experiments/\<exp_id\>             | GET        | show specific exp           |           |
+| /experiments/api/\<exp_id\>         | GET        | get specific exp           |           |
 | /experiments/                       | POST       | create exp                 |           |
 | /experiments/\<exp_id\>             | PATCH      | update exp                 |           |
 | /experiments/\<exp_id\>             | DELETE     | delete exp                 |           |
