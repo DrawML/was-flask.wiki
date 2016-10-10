@@ -25,18 +25,18 @@
 | /data/api/\<data_id\>               | GET        | get specific data file     | application/json          |
 | /data/\<data_id\>                   | PATCH      | update data(name)          | application/json          |
 | /data/\<data_id\>                   | DELETE     | delete data                |           |
-| /tests/                       | GET        | show all user's trained model    |           |
-| /tests/\<exp_id\>             | GET        | show specific trained model      |           |
-| /tests/\<exp_id\>/update      | POST       | update trained model             | application/json          |
-| /tests/\<exp_id\>/\<model_id\>| POST       | run trained model with data      | application/json          |
-| /tests/\<exp_id\>             | DELETE     | delete test                      |           |
-| /tests/\<exp_id\>stop         | DELETE     | stop test                        |           |
-| /tests/\<exp_id\>status       | GET        | get trained model status         | application/json          |
-| /tests/\<exp_id\>clear        | DELETE     | clear trained model status cache | application/json          |
-| /log/                         | GET        | show all user's trained model    |           |
-| /log/\<exp_id\>               | GET        | show specific trained model      |           |
-| /log/\<exp_id\>/update        | POST       | update trained model             | application/json          |
-| /log/\<exp_id\>               | DELETE     | delete log                       |           |
+| /tests/                                | GET        | show all user's trained model    |           |
+| /tests/\<trainedmodel_id\>             | GET        | show specific trained model      |           |
+| /tests/\<trainedmodel_id\>/update      | POST       | update trained model             | application/json          |
+| /tests/\<trainedmodel_id\>/\<model_id\>| POST       | run trained model with data      | application/json          |
+| /tests/\<trainedmodel_id\>             | DELETE     | delete test                      |           |
+| /tests/\<trainedmodel_id\>stop         | DELETE     | stop test                        |           |
+| /tests/\<trainedmodel_id\>status       | GET        | get trained model status         | application/json          |
+| /tests/\<trainedmodel_id\>clear        | DELETE     | clear trained model status cache | application/json          |
+| /log/                          | GET        | show all user's trained model    |           |
+| /log/\<data_id\>               | GET        | show specific trained model      |           |
+| /log/\<data_id\>/update        | POST       | update trained model             | application/json          |
+| /log/\<data_id\>               | DELETE     | delete log                       |           |
 
 
 
