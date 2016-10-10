@@ -1,30 +1,40 @@
 # DrawML WAS-flask REST API
 
-| URI(default)                        | Method     | Description                | Default   |
-| ----------------------------------  |:----------:| -------------------------- | --------  |
+| URI(default)                        | Method     | Description                | Content-Type   |
+| ----------------------------------  |:----------:| -------------------------- | -------------  |
 | /                                   | GET        | redirect to index          |           |
 | /index                              | GET        | initial page               |           |
 | /auth/signin                        | GET        | signin page                |           |
 | /auth/signout                       | GET        | signout                    |           |
 | /auth/register                      | GET        | register                   |           |
-| /experiments/                       | GET        | show all user's exp         |           |
-| /experiments/\<exp_id\>             | GET        | show specific exp           |           |
-| /experiments/api/\<exp_id\>         | GET        | get specific exp           |           |
-| /experiments/                       | POST       | create exp                 |           |
-| /experiments/\<exp_id\>             | PATCH      | update exp                 |           |
+| /experiments/                       | GET        | show all user's exp        |           |
+| /experiments/\<exp_id\>             | GET        | show specific exp          |           |
+| /experiments/api/\<exp_id\>         | GET        | get specific exp           | application/json          |
+| /experiments/                       | POST       | create exp                 | application/json          |
+| /experiments/\<exp_id\>             | PATCH      | update exp                 | application/json          |
 | /experiments/\<exp_id\>             | DELETE     | delete exp                 |           |
-| /experiments/\<exp_id\>run          | POST       | run exp                    |           |
+| /experiments/\<exp_id\>run          | POST       | run exp                    | application/xml          |
 | /experiments/\<exp_id\>stop         | DELETE     | stop exp                   |           |
-| /experiments/\<exp_id\>status       | GET        | get experiement status     |           |
+| /experiments/\<exp_id\>status       | GET        | get experiement status     | application/json          |
 | /experiments/\<exp_id\>clear        | DELETE     | clear experiement status cache     |           |
-| /data/upload                        | GET        | show upload form           |           |
-| /data/                              | POST       | upload new file            |           |
+| /data/upload                        | GET        | show upload form           | multipart          |
+| /data/                              | POST       | upload new file            | application/json          |
 | /data/                              | GET        | show all data files        |           |
 | /data/\<data_id\>                   | GET        | show specific data file    |           |
-| /data/api                           | GET        | get all user's data files  |           |
-| /data/api/\<data_id\>               | GET        | get specific data file     |           |
-| /data/\<data_id\>                   | PATCH      | update data(name)          |           |
+| /data/api                           | GET        | get all user's data files  | application/json          |
+| /data/api/\<data_id\>               | GET        | get specific data file     | application/json          |
+| /data/\<data_id\>                   | PATCH      | update data(name)          | application/json          |
 | /data/\<data_id\>                   | DELETE     | delete data                |           |
+| /tests/                       | GET        | show all user's trained model    |           |
+| /tests/\<exp_id\>             | GET        | show specific trained model      |           |
+| /tests/\<exp_id\>/update      | POST       | update trained model             | application/json          |
+| /tests/\<exp_id\>/\<model_id\>| POST       | run trained model with data      | application/json          |
+| /tests/\<exp_id\>             | DELETE     | delete test                      |           |
+| /tests/\<exp_id\>stop         | DELETE     | stop test                        |           |
+| /tests/\<exp_id\>status       | GET        | get trained model status         | application/json          |
+| /tests/\<exp_id\>clear        | DELETE     | clear trained model status cache | application/json          |
+
+
 
 
 -----------------------------------
