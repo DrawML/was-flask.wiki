@@ -33,6 +33,10 @@
 | /tests/\<exp_id\>stop         | DELETE     | stop test                        |           |
 | /tests/\<exp_id\>status       | GET        | get trained model status         | application/json          |
 | /tests/\<exp_id\>clear        | DELETE     | clear trained model status cache | application/json          |
+| /log/                         | GET        | show all user's trained model    |           |
+| /log/\<exp_id\>               | GET        | show specific trained model      |           |
+| /log/\<exp_id\>/update        | POST       | update trained model             | application/json          |
+| /log/\<exp_id\>               | DELETE     | delete log                       |           |
 
 
 
